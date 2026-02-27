@@ -1,0 +1,66 @@
+@use "../abstracts" as *;
+
+.video-wrapper {
+  width: $video-max-width;
+  position: relative;
+  padding: $padding-small;
+  @include flex-center;
+}
+
+.myVideo {
+  width: 100%;
+  object-fit: cover;
+}
+
+.controls {
+  padding: $padding-medium 0;
+  @include absolute-center-x;
+  bottom: 0;
+  width: $control-width;
+  background: inherit;
+  z-index: $z-index-controls;
+}
+
+.controls--top {
+  width: 100%;
+}
+
+.progress {
+  width: 100%;
+}
+
+.controls--bottom {
+  width: 100%;
+  @include flex-align-center;
+  flex-wrap: wrap;
+  position: relative;
+  gap: $gap-medium;
+}
+
+.fullScreen {
+  position: absolute;
+  right: $padding-small;
+}
+
+.controls img {
+  width: $icon-size;
+  height: $icon-size;
+  cursor: pointer;
+}
+
+.speed-control {
+  background: $color-transparent;
+  color: $color-white;
+  border: 1px solid $color-white;
+  border-radius: 4px;
+  padding: 2px $padding-small;
+  cursor: pointer;
+  font-size: $font-size-base;
+  margin-left: auto;
+  margin-right: 40px;
+}
+
+.option {
+  background: $color-dark;
+  color: $color-white;
+}
